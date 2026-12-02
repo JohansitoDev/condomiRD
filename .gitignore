@@ -1,0 +1,17 @@
+.gradle/
+build/
+composeApp/build/
+backend/.venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/condominio.db
+backend/uploads/
+backend/.jwt_secret
+backend/.admin_credentials
+backend/.security_credentials
+backend/.env
+backend/firebase-service-account*.json
+composeApp/google-services.json
+*.py[cod]
+.idea/
+*.iml

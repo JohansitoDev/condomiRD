@@ -1,0 +1,4 @@
+<resources>
+    <string name="notification_default_title">Condominio</string>
+    <string name="notification_channel_name">Avisos de la comunidad</string>
+</resources>
